@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOA - Goal-Oriented Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GOA <span>Academy</span></div>
+        <nav>
+            <a href="#about">ჩვენ შესახებ</a>
+            <a href="#courses">მიმართულებები</a>
+            <a href="#search-section">ძიება</a>
+            <a href="#contact">კონტაქტი</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="goa-banner.png" alt="GOA Banner" class="hero-img">
+        <h1>Goal-Oriented Academy • GOA</h1>
+        <p class="subtitle" id="typingText"></p>
+        <p class="quote">
+            „საქართველოში ყველაზე სანდო და ერთადერთი აკადემია, რომელიც პერსონალურად მოგიდგება და დაგეხმარება ნებისმიერი ცხოვრებისეული პრობლემის მოგვარებაში. დაგისახავ დიად მიზნებს და ბოლომდე მოგეხმარები მათ მიღწევაში.“
+        </p>
+        <p class="author">— პატივისცემით, ნიკა კეშელავა</p>
+        <a href="#contact" class="btn">დარეგისტრირდი</a>
+    </section>
+
+    <section id="about" class="container">
+        <h2>ჩვენ შესახებ</h2>
+        <div class="info-grid">
+            <div class="card">
+                <h3>სწავლების ფორმატი</h3>
+                <p>In-person classes (ადგილზე) და Online classes (ონლაინ).</p>
+            </div>
+            <div class="card">
+                <h3>ენები</h3>
+                <p>Georgian language, English და Russian.</p>
+            </div>
+            <div class="card">
+                <h3>ასაკი და ფასი</h3>
+                <p>მიღება 9 წლიდან • ფასების კატეგორია: ₾₾</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="container">
+        <h2>მიმართულებები</h2>
+        <div class="info-grid">
+            <div class="card">
+                <h3>პროგრამირება</h3>
+                <p>ვებ-დეველოპმენტი, ალგორითმები და პრაქტიკული პროექტები.</p>
+            </div>
+            <div class="card">
+                <h3>ხელოვნური ინტელექტი (AI)</h3>
+                <p>თანამედროვე AI ხელსაწყოები და ტექნოლოგიების შესწავლა.</p>
+            </div>
+            <div class="card">
+                <h3>გრაფიკული დიზაინი</h3>
+                <p>ვიზუალური დიზაინი და კრეატიული პროექტების შექმნა.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="search-section" class="container">
+        <h2>ინფორმაციის ძიება</h2>
+        <input type="text" id="searchInput" placeholder="მოძებნე (მაგ: Online, English, შარტავას, AI)...">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">ყველა</button>
+            <button class="filter-btn" data-category="course">კურსები</button>
+            <button class="filter-btn" data-category="format">ფორმატი & ენები</button>
+            <button class="filter-btn" data-category="contact">კონტაქტი</button>
+        </div>
+        
+        <div id="searchResults" class="search-list">
+            <div class="search-item" data-category="course">პროგრამირება — ტექნოლოგიები და კოდირება (9 წლიდან)</div>
+            <div class="search-item" data-category="course">AI (ხელოვნური ინტელექტი) — თანამედროვე ტექნოლოგიური კურსი</div>
+            <div class="search-item" data-category="course">გრაფიკული დიზაინი — დიზაინის კურსები GOA-ში</div>
+            <div class="search-item" data-category="format">Online classes — სწავლა ონლაინ ფორმატში</div>
+            <div class="search-item" data-category="format">In-person classes — დასწრებითი სწავლება თბილისში</div>
+            <div class="search-item" data-category="format">ენები — Georgian language, English, Russian</div>
+            <div class="search-item" data-category="contact">მისამართი — საბურთალო, ჟიული შარტავას 43, თეთრი კვადრატის ბიზნეს ცენტრი</div>
+            <div class="search-item" data-category="contact">ტელეფონი — 555 23 67 62</div>
+            <div class="search-item" data-category="contact">YouTube — youtube.com (GOA-ს ვიდეო გაკვეთილები)</div>
+            <div class="search-item" data-category="contact">Messenger — Goal-Oriented Academy • GOA</div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>კონტაქტი და რეგისტრაცია</h2>
+        <div class="contact-box">
+            <div class="contact-info">
+                <p><strong>მისამართი:</strong> საბურთალო, შარტავას 43, თეთრი კვადრატის ბიზნეს ცენტრი, Tbilisi</p>
+                <p><strong>ტელეფონი:</strong> 555 23 67 62</p>
+                <p><strong>Messenger:</strong> Goal-Oriented Academy • GOA</p>
+                <p><strong>YouTube:</strong> <a href="https://youtube.com" target="_blank">youtube.com</a></p>
+            </div>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="შენი სახელი" required>
+                <input type="text" id="phone" placeholder="ტელეფონი ან ემაილი" required>
+                <textarea id="message" rows="3" placeholder="რა კურსი გაინტერესებს?" required></textarea>
+                <button type="submit" class="btn">გაგზავნა</button>
+                <p id="formMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Goal-Oriented Academy • GOA. ყველა უფლება დაცულია.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
